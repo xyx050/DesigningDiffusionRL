@@ -4,7 +4,7 @@ A Unified Path-Space View
 </h1>
 
 <p align="center">
-<strong>Accepted to NeurIPS 2026</strong> · Official PyTorch Implementation
+<strong>NeurIPS 2026</strong> · Official PyTorch Implementation
 </p>
 
 <div align="center">
@@ -13,9 +13,6 @@ A Unified Path-Space View
   </a>
   <a href="https://arxiv.org/abs/2608.14430">
     <img src="https://img.shields.io/badge/arXiv-2608.14430-b31b1b.svg" alt="arXiv">
-  </a>
-  <a href="https://arxiv.org/pdf/2608.14430v1">
-    <img src="https://img.shields.io/badge/Paper-PDF-blue.svg" alt="Paper PDF">
   </a>
   <a href="#citation">
     <img src="https://img.shields.io/badge/Citation-BibTeX-green.svg" alt="BibTeX">
